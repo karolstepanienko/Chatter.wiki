@@ -11,3 +11,8 @@ ctrl + shift + P --> Tasks:Run task --> Run project.
 ```
 ctrl + shift + P --> Tasks:Run task --> Run tests.
 ```
+
+### Opis projektu:
+- [Opis](Opis.md)
+### Wymagania projektowe:
+- [Wymagania](Wymagania.md)
