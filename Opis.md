@@ -9,4 +9,4 @@ Prosta strona serwisu społecznościowego. Inspiracje to między innymi:
 Projekt tego typu wydaje się być łatwy do dostosowania. Liczba funkcjonalności, które można zrealizować jest bardzo duża. Dzięki temu w trakcie realizowania projektu będziemy w stanie dynamicznie dostosowywać listę priorytetów. Dopisywać nowe pomysły czy realizować stare w inny sposób, za pomocą innych narzędzi.
 
 ## Strona gówna:
- - [Home](Home.md)
+ - [Home](Home)

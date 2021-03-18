@@ -31,4 +31,5 @@ Priorytet jest tym niższy im głębiej znajduje się dana funkcjonalność.
     2. Przechowywanie opublikowanej zawartości.
 
 ## Strona gówna:
- - [Home](Home.md)
+ - [Home](Home)
+<!---komentarz-->
