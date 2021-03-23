@@ -20,17 +20,16 @@ Podstawowe wymagania mają priorytet I.
         2. [II.d] Ustawianie awatara użytkownika.
         3. [III.a] Zdjęcie profilowe.
         4. [II.a] Zmiana hasła za pomocą e-maila.
-        5. [II.c] Obserwowanie innych użytkowników.
     ---
     3. [I.c] Publikowanie zawartości. Publikowana zawartość jest przypisywana do konta.
         1. [I.c.a] Linki.
-        2. Niewielkie obrazy.
+        2. [II.f] Niewielkie obrazy.
             1. (Do zdefinowania)
         3. [I.c] Opcje publikacji.
             1. [I.c.b] Na koncie. (Prywatne)
-            2. Tylko dla określonych użytkowników (znajomych).
-            3. Tylko dla obserwujacych.
-            4. [I.c.c] Publiczne (inni użytkownicy mogą oceniać publiczne publikacje).
+            2. [I.c.c] Publiczne ([III.d] inni użytkownicy mogą oceniać publiczne publikacje).
+            3. [I.c.d] Tylko dla określonych użytkowników (znajomych).
+            4. [I.c.e] Tylko dla obserwujacych.
 ---
 2. [I.d] Budowanie sieci społecznościowej.
     1. [I.d.a] Możliwość sprawdzenia czasu ostatniej obecności użytkownika na seriwsie.
@@ -38,33 +37,33 @@ Podstawowe wymagania mają priorytet I.
         1. Zapraszanie do obserwowania użytkowników.
     3. [I.d.c]Lista znajomych.
         1. Zapraszanie do znajomych.
-    4. Blokowanie użytkowników.
-    5. Grupy tematyczne.
+    4. [II.e]Blokowanie użytkowników.
+    5. [II.g] Grupy tematyczne.
         1. Administratorzy grupy.
         2. Zarządzanie grupą:
             1. Dodawanie członków.
             2. Usuwanie członków.
-    6. Tagi dla postów.
+    6. [I.d.d] Tagi dla postów.
 ---
 3. [I.f] Powiadomienia.
     1. [III.c] Na pulpicie.
     3. [I.f.a] Zakładka z powiadomieniami.
-    2. Zapraszanie do obserwowania użytkowników.
-    3. Aktywność obserwowanych użytkowników.
+    2. [II.c.c] Zapraszanie do obserwowania użytkowników.
+    3. [II.c.d] Aktywność obserwowanych użytkowników.
 ---
 4. [I.e] Baza danych.
     1. Przeszukiwanie po:
         1. [I.e.a] Treści linka.
         2. [I.e.b] Tytule wiadomości.
-        3. Treści wiadomości.
-        4. [I.e.c] Loginie użytkownika.
-        5. [I.e.d]Tagach postu.
-        6. Nazwie grupy.
+        3. [I.e.c] Loginie użytkownika.
+        4. [I.e.d] Tagach postu.
+        5. [I.e.e] Treści wiadomości.
+        6. [II.g] Nazwie grupy.
     2. Przechowywanie opublikowanej zawartości.
-        1. **P** Wiadomości tekstowe.
-        2. Opublikowane grafiki.
-        3. **P** Linki.
-        4. **P** Lista obserwowanych użytkowników.
+        1. [I.g.a] Wiadomości tekstowe.
+        2. [II.f] Opublikowane grafiki.
+        3. [I.g.b] Linki.
+        4. [I.g.c] Lista obserwowanych użytkowników.
 
 ## Strona gówna:
  - [Home](Home)
