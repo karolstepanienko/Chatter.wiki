@@ -4,7 +4,6 @@ Priorytet jest tym wyższy im niższa wartość w nawiasach kwadratowych.
 Podstawowe wymagania mają priorytet I.
 ```
 1. Interfejs użytkownika.
-
     ---
     1. [I.a] Mechanizm logowania.
         1. [I.a.a] Login (unikalny)
@@ -18,6 +17,7 @@ Podstawowe wymagania mają priorytet I.
     2. [I.b] Zarządzanie kontem.
         1. [I.b.a] Zmiana loginu.
         2. [II.d] Ustawianie awatara użytkownika.
+        3. [I.b.c] Ustawienie krótkiego opisu, domyślnie pustego.
         3. [III.a] Zdjęcie profilowe.
         4. [II.a] Zmiana hasła za pomocą e-maila.
         5. [II.c] Obserwowanie innych użytkowników.
@@ -31,6 +31,19 @@ Podstawowe wymagania mają priorytet I.
             2. Tylko dla określonych użytkowników (znajomych).
             3. Tylko dla obserwujacych.
             4. [I.c.c] Publiczne (inni użytkownicy mogą oceniać publiczne publikacje).
+    ---
+    4. Interakcje z postami.
+        1. Reakcje.
+        2. Komentarze.
+            1. Reakcje pod komentarzami.
+        3. Udostępnianie postu poprzez osadzenie go na swoim profilu.
+        4. Licznik reakcji.
+        5. Licznik kometarzy.
+        6. Licznik udostępnień.
+    ---
+    5. Edytor tekstowy.
+        1. Emoji.
+        2. Formatowanie.
 ---
 2. [I.d] Budowanie sieci społecznościowej.
     1. [I.d.a] Możliwość sprawdzenia czasu ostatniej obecności użytkownika na seriwsie.
@@ -52,7 +65,16 @@ Podstawowe wymagania mają priorytet I.
     2. Zapraszanie do obserwowania użytkowników.
     3. Aktywność obserwowanych użytkowników.
 ---
-4. [I.e] Baza danych.
+4. Komunikator.
+    1. Czaty prywatne.
+    2. Czaty grupowe.
+        1. Zmiana nazwy czatu.
+        2. Awatar czatu.
+        3. Administratorzy czatu.
+        4. Dodawanie użytkowników.
+        5. Usuwanie użytkowników.
+---
+5. [I.e] Baza danych.
     1. Przeszukiwanie po:
         1. [I.e.a] Treści linka.
         2. [I.e.b] Tytule wiadomości.
@@ -60,11 +82,20 @@ Podstawowe wymagania mają priorytet I.
         4. [I.e.c] Loginie użytkownika.
         5. [I.e.d]Tagach postu.
         6. Nazwie grupy.
+        7. Ograniczenia dla czasu publikacji.
     2. Przechowywanie opublikowanej zawartości.
         1. **P** Wiadomości tekstowe.
         2. Opublikowane grafiki.
         3. **P** Linki.
         4. **P** Lista obserwowanych użytkowników.
+        5. Lista znajomych.
+        6. Czas publikacji treści.
+---
+6. Strona główna.
+    1. Wyświetlanie postów znajomych.
+    2. Wyświetlanie postów użytkowników obserwowanych.
+    3. Wyświetlanie reklam.
+    4. Możliwość wyboru wyświetlanej zawartości.
 
 ## Strona gówna:
  - [Home](Home)
