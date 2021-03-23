@@ -32,31 +32,30 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
         3. [I.c] Opcje publikacji.
             1. [I.c.b] Na koncie. (Prywatne)
             2. [I.c.c] Publiczne 
-                1. [III.d] inni użytkownicy mogą oceniać publiczne publikacje.
             3. [I.c.d] Tylko dla określonych użytkowników (znajomych).
             4. [I.c.e] Tylko dla obserwujacych.
     ---
-    4. Interakcje z postami.
-        1. Reakcje.
-        2. Komentarze.
-            1. Reakcje pod komentarzami.
-        3. Udostępnianie postu poprzez osadzenie go na swoim profilu.
-        4. Licznik reakcji.
-        5. Licznik kometarzy.
-        6. Licznik udostępnień.
+    4. [III.d]Interakcje z postami.
+        1. [III.d.a] Reakcje.
+        2. [III.d.b] Komentarze.
+            1. [III.d.e] Reakcje pod komentarzami.
+        3. [III.d.c] Udostępnianie postu poprzez osadzenie go na swoim profilu.
+        4. [III.d.a] Licznik reakcji.
+        5. [III.d.b] Licznik kometarzy.
+        6. [III.d.c] Licznik udostępnień.
     ---
-    5. Edytor tekstowy.
-        1. Emoji.
-        2. Formatowanie.
+    5. [III.h] Edytor tekstowy.
+        1. [III.h.a] Emoji.
+        2. [III.h.b] Formatowanie.
             
 ---
 2. [I.d] Budowanie sieci społecznościowej.
     1. [I.d.a] Możliwość sprawdzenia czasu ostatniej obecności użytkownika na seriwsie.
     2. [I.d.b] Możliwość obserwowania innych użytkowników.
         1. Zapraszanie do obserwowania użytkowników.
-    3. [I.d.c]Lista znajomych.
+    3. [I.d.c] Lista znajomych.
         1. Zapraszanie do znajomych.
-    4. [II.e]Blokowanie użytkowników.
+    4. [II.e] Blokowanie użytkowników.
     5. [II.g] Grupy tematyczne.
         1. Administratorzy grupy.
         2. Zarządzanie grupą:
@@ -70,14 +69,14 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
     3. [II.c.c] Zapraszanie do obserwowania użytkowników.
     4. [II.c.d] Aktywność obserwowanych użytkowników.
 ---
-4. Komunikator.
-    1. Czaty prywatne.
-    2. Czaty grupowe.
-        1. Zmiana nazwy czatu.
-        2. Awatar czatu.
-        3. Administratorzy czatu.
-        4. Dodawanie użytkowników.
-        5. Usuwanie użytkowników.
+4. [II.h]Komunikator.
+    1. [II.h.a] Czaty prywatne.
+    2. [II.h.b] Czaty grupowe.
+        1. [II.h.c] Zmiana nazwy czatu.
+        2. [II.h.d] Awatar czatu.
+        3. [II.h.e] Administratorzy czatu.
+        4. [II.h.b] Dodawanie użytkowników.
+        5. [II.h.b] Usuwanie użytkowników.
 ---
 5. [I.e] Baza danych.
     1. Przeszukiwanie po:
@@ -86,32 +85,32 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
         3. [I.e.c] Loginie użytkownika.
         4. [I.e.d] Tagach postu.
         5. [I.e.e] Treści wiadomości.
-        6. [II.g] Nazwie grupy.
-        7. Ograniczenia dla czasu publikacji.
+        6. [II.g.a] Nazwie grupy.
+        7. [II.i] Ograniczenia dla czasu publikacji.
     2. Przechowywanie opublikowanej zawartości.
         1. [I.g.a] Wiadomości tekstowe.
         2. [II.f] Opublikowane grafiki.
         3. [I.g.b] Linki.
         4. [I.g.c] Lista obserwowanych użytkowników.
-        5. Lista znajomych.
-        6. Czas publikacji treści.
+        5. [I.g.c]Lista znajomych.
+        6. [II.i]Czas publikacji treści.
 ---
-6. Strona główna.
-    1. Wyświetlanie postów znajomych.
-    2. Wyświetlanie postów użytkowników obserwowanych.
-    3. Wyświetlanie reklam.
-    4. Możliwość wyboru wyświetlanej zawartości.
+6. [I.g] Strona główna.
+    1. [I.g.a] Wyświetlanie postów znajomych.
+    2. [I.g.b] Wyświetlanie postów użytkowników obserwowanych.
+    3. [III.e] Wyświetlanie reklam.
+    4. [I.g.c] Możliwość wyboru wyświetlanej zawartości.
 ---
-7. Analityka.
+7. [III.g] Analityka.
     1. Wyświetlanie wykresów względem czasu:
         1. Dla użytkownika:
-            1. Listy obserwujących.
-            2. Listy znajomych.
-            2. Reakcji pod postem.
-            3. Komentarzy pod postem.
-            4. Udostępnień postu.
+            1. [III.g.b]Listy obserwujących.
+            2. [III.g.b]Listy znajomych.
+            2. [III.g.c]Reakcji pod postem.
+            3. [III.g.d]Komentarzy pod postem.
+            4. [III.g.e]Udostępnień postu.
         2. Dla wszystkich użytkowników:
-            1. Liczba postów z danym tagiem (popularność tagu).
+            1. [III.g.a] Liczba postów z danym tagiem (popularność tagu).
 
 ## Strona gówna:
  - [Home](Home)
