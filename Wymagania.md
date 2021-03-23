@@ -4,7 +4,8 @@
 Priorytet jest tym wyższy im niższa wartość w nawiasach kwadratowych.
 * 'I' ma wyższy priorytet niż 'II'.
 * 'a' ma wyższy priorytet niż 'b'.
-* Podstawowe wymagania mają priorytet 'I'.
+* Podstawowe wymagania mają priorytet 'I'. \
+Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "znajdź" przeglądarki wpisując np: '[I.a'
 
 1. Interfejs użytkownika.
     ---
