@@ -28,12 +28,12 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
     3. [I.c] Publikowanie zawartości. Publikowana zawartość jest przypisywana do konta.
         1. [I.c.a] Linki.
         2. [II.f] Niewielkie obrazy.
-            1. (Do zdefinowania)
+            1. (Do zdefiniowania)
         3. [I.c] Opcje publikacji.
             1. [I.c.b] Na koncie. (Prywatne)
             2. [I.c.c] Publiczne 
             3. [I.c.d] Tylko dla określonych użytkowników (znajomych).
-            4. [I.c.e] Tylko dla obserwujacych.
+            4. [I.c.e] Tylko dla obserwujących.
     ---
     4. [III.d]Interakcje z postami.
         1. [III.d.a] Reakcje.
@@ -41,7 +41,7 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
             1. [III.d.e] Reakcje pod komentarzami.
         3. [III.d.c] Udostępnianie postu poprzez osadzenie go na swoim profilu.
         4. [III.d.a] Licznik reakcji.
-        5. [III.d.b] Licznik kometarzy.
+        5. [III.d.b] Licznik komentarzy.
         6. [III.d.c] Licznik udostępnień.
     ---
     5. [III.h] Edytor tekstowy.
@@ -50,7 +50,7 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
             
 ---
 2. [I.d] Budowanie sieci społecznościowej.
-    1. [I.d.a] Możliwość sprawdzenia czasu ostatniej obecności użytkownika na seriwsie.
+    1. [I.d.a] Możliwość sprawdzenia czasu ostatniej obecności użytkownika na serwisie.
     2. [I.d.b] Możliwość obserwowania innych użytkowników.
         1. Zapraszanie do obserwowania użytkowników.
     3. [I.d.c] Lista znajomych.
@@ -92,8 +92,8 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
         2. [II.f] Opublikowane grafiki.
         3. [I.g.b] Linki.
         4. [I.g.c] Lista obserwowanych użytkowników.
-        5. [I.g.c]Lista znajomych.
-        6. [II.i]Czas publikacji treści.
+        5. [I.g.c] Lista znajomych.
+        6. [II.i] Czas publikacji treści.
 ---
 6. [I.g] Strona główna.
     1. [I.g.a] Wyświetlanie postów znajomych.
@@ -104,11 +104,11 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
 7. [III.g] Analityka.
     1. Wyświetlanie wykresów względem czasu:
         1. Dla użytkownika:
-            1. [III.g.b]Listy obserwujących.
-            2. [III.g.b]Listy znajomych.
-            2. [III.g.c]Reakcji pod postem.
-            3. [III.g.d]Komentarzy pod postem.
-            4. [III.g.e]Udostępnień postu.
+            1. [III.g.b] Listy obserwujących.
+            2. [III.g.b] Listy znajomych.
+            2. [III.g.c] Reakcji pod postem.
+            3. [III.g.d] Komentarzy pod postem.
+            4. [III.g.e] Udostępnień postu.
         2. Dla wszystkich użytkowników:
             1. [III.g.a] Liczba postów z danym tagiem (popularność tagu).
 
