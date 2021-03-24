@@ -7,7 +7,7 @@ Priorytet jest tym wyższy im niższa wartość w nawiasach kwadratowych.
 * Podstawowe wymagania mają priorytet 'I'. \
 Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "znajdź" przeglądarki wpisując np: '[I.a'
 
-1. Interfejs użytkownika.
+1. #### Interfejs użytkownika.
     ---
     1. [I.a] Mechanizm logowania.
         1. [I.a.a] Login (unikalny)
@@ -111,6 +111,13 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
             4. [III.g.e] Udostępnień postu.
         2. Dla wszystkich użytkowników:
             1. [III.g.a] Liczba postów z danym tagiem (popularność tagu).
+---
+
+### Wymagania niefunkcjonalne:
+1. [I.h] Jednolita szata graficzna.
+2. [II.j.a] Tryb ciemny.
+    1. [II.j.b] Możliwość przełączania się pomiędzy trybami jasnymi i ciemnymi.
+    2. [II.j.c] Przypisanie preferowanego trybu do konta użytkownika.
 
 ## Strona gówna:
  - [Home](Home)
