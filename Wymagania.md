@@ -114,8 +114,10 @@ Przeszukiwanie listy po priorytecie można zrealizować wykorzystując funcję "
 ---
 
 ### Wymagania niefunkcjonalne:
-1. [I.h] Jednolita szata graficzna.
-2. [II.j.a] Tryb ciemny.
+1. [I.h.a] Jednolita szata graficzna.
+2. [I.h.b] Logo. \
+     ![logo](logo.png)
+3. [II.j.a] Tryb ciemny.
     1. [II.j.b] Możliwość przełączania się pomiędzy trybami jasnymi i ciemnymi.
     2. [II.j.c] Przypisanie preferowanego trybu do konta użytkownika.
 
