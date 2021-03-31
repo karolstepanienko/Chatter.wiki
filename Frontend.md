@@ -13,7 +13,11 @@ npm create-react-app chatter
 ```
 git clean -f
 ```
-4. Uruchomić aplikację komendą (w folderze javascript/com/chatter):
+4. Może być potrzebna komenda:
+```
+git restore .
+```
+5. Uruchomić aplikację komendą (w folderze src/main/javascript/com/chatter):
 ```
 npm start
 ```
