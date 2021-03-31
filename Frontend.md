@@ -5,10 +5,13 @@
 ```
 npm create-react-app chatter
 ```
-3. Zastąpić pliki w folderach plikami z repozytorium (git restore):
+3. Zastąpić pliki w folderach plikami z repozytorium:
     1. javascript/com/chatter/src
     2. javascript/com/chatter/public
-4. Inne pliki w tych folderach należy usunąć.
+4. Inne pliki w tych folderach należy usunąć. Można to wykonać komendą:
+```
+git clean -f
+```
 4. Uruchomić aplikację komendą (w folderze javascript/com/chatter):
 ```
 npm start
