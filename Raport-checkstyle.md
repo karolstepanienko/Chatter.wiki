@@ -3,7 +3,7 @@
   ```
   mvn checkstyle:checkstyle
   ```
-- dla commitu #8775 Java checkstyle informuje o jednym błędzie, który zostanie naprawiony przez Kamila.
+- dla commitu #8776 Java checkstyle nie informuje o żadnym błędzie.
 
 ## Strona gówna:
  - [Home](Home)
