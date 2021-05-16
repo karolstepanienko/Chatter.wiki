@@ -3,7 +3,7 @@
   ```
   mvn checkstyle:checkstyle
   ```
-- dla commitu #8776 Java checkstyle nie informuje o żadnym błędzie.
+- Na chwilę obecną Java checkstyle nie informuje o żadnym błędzie.
 
 ## Strona gówna:
  - [Home](Home)
