@@ -17,3 +17,15 @@ ctrl + shift + P --> Tasks:Run task --> Run tests.
 
 ### Wymagania projektowe:
 - [Wymagania](Wymagania)
+
+### Instrukcja uruchomienia:
+- [Uruchomienie](Uruchomienie)
+
+### Moduły aplikacji frontendowej:
+- [Moduły](React-moduły)
+
+### Raport checkstyle:
+- [Checkstyle](Raport-Checkstyle)
+
+### Raport walidacji W3C:
+- [W3C](Raport-W3C)
