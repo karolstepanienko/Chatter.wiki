@@ -29,3 +29,6 @@ ctrl + shift + P --> Tasks:Run task --> Run tests.
 
 ### Raport walidacji W3C:
 - [W3C](Raport-W3C)
+
+### Raport eslint
+- [Eslint](RaportEsLint)
